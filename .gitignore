@@ -1,0 +1,32 @@
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files (state is managed by Terraform Cloud)
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Variable files that may contain secrets
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration / credentials
+.terraformrc
+terraform.rc
+
+# OpenStack credentials (openrc) — NE JAMAIS committer
+openrc*
+*openrc*
+*.sh
+
+# Terraform lock file is kept in VCS (do not ignore .terraform.lock.hcl)
