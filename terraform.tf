@@ -5,14 +5,20 @@ terraform {
     organization = "Sipixer"
 
     workspaces {
-      name = "cloud-programmation"
+      tags    = ["cloud-programmation"]
+      project = "OVH"
     }
   }
 
   required_providers {
     ovh = {
       source  = "ovh/ovh"
-      version = "~> 2.0"
+      version = "~> 2.15.0"
     }
+    openstack = {
+      source  = "terraform-provider-openstack/openstack"
+      version = "~> 3.4.0"
+    }
+
   }
 }

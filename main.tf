@@ -24,7 +24,7 @@ locals {
 resource "ovh_cloud_project_instance" "instance" {
   service_name   = var.ovh_project_id
   region         = var.region
-  name           = "${var.prefix}-${var.instance_name}"
+  name           = "${var.prefix}-${terraform.workspace}-${var.instance_name}"
   billing_period = "hourly"
 
   flavor {
@@ -40,7 +40,7 @@ resource "ovh_cloud_project_instance" "instance" {
   }
 
   ssh_key_create {
-    name       = "${var.prefix}-${var.instance_name}-key"
+    name       = "${var.prefix}-${terraform.workspace}-${var.instance_name}-key"
     public_key = var.ssh_public_key
   }
 }
